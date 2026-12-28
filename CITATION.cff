@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Inclusion in the Unmarked Length Set of an Ellipse (PC-10300)"
+message: "If you use this work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: "2026-12-28"
+license: CC-BY-4.0
